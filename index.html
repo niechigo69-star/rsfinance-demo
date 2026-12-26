@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RSFINANCE | 全球多资产交易平台 · 外汇、贵金属、指数与股票差价合约</title>
+  <meta name="description" content="RSFINANCE 融合机构级执行科技与极简交易体验，一个账户探索外汇、贵金属、大宗商品、指数、股票与 ETF 差价合约。支持 MT4/MT5、Web Trader 与移动端 App。">
+  <meta name="keywords" content="RSFINANCE,外汇交易,差价合约,贵金属交易,黄金交易,指数交易,股票差价合约,MT5,跟单交易">
+  <meta name="theme-color" content="#050b17">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="RSFINANCE">
+  <meta property="og:title" content="RSFINANCE | 掌控交易，闪耀未来">
+  <meta property="og:description" content="一个账户，探索外汇、贵金属、大宗商品、指数、股票与 ETF 的全球交易机遇。">
+  <link rel="preload" href="assets/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "RSFINANCE",
+    "inLanguage": "zh-CN",
+    "description": "RSFINANCE 全球多资产交易平台，提供外汇、贵金属、大宗商品、指数、股票与 ETF 差价合约交易服务。"
+  }
+  </script>
+</head>
+<body>
+
+<!-- ============ SVG icon sprite ============ -->
+<svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-chevron-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 6.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 21a7 7 0 0 1 14 0M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14a6 6 0 0 1 4 7"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-shield-plain" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></symbol>
+  <symbol id="i-spread" viewBox="0 0 24 24"><path d="M7 8 3 12l4 4M17 8l4 4-4 4M3 12h18"/></symbol>
+  <symbol id="i-leverage" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h15a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5"/><path d="M16 13.5h2"/></symbol>
+  <symbol id="i-headset" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2" y="13" width="4" height="6" rx="2"/><rect x="18" y="13" width="4" height="6" rx="2"/><path d="M20 19a3 3 0 0 1-3 3h-3"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14.5v2.5"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M7 15l4-4 3 3 5-7"/></symbol>
+  <symbol id="i-candles" viewBox="0 0 24 24"><path d="M7 3v4M7 17v4M17 2v5M17 15v7"/><rect x="5" y="7" width="4" height="10" rx="1"/><rect x="15" y="7" width="4" height="8" rx="1"/></symbol>
+  <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 8h6M9 12h6M12 8v8M9 16h6"/></symbol>
+  <symbol id="i-forex" viewBox="0 0 24 24"><circle cx="9" cy="12" r="7"/><path d="M6 9.5h5M6 12h5M6 14.5h5M9 9.5v5.5"/><path d="M15.5 5.5a7 7 0 0 1 0 13"/></symbol>
+  <symbol id="i-oil" viewBox="0 0 24 24"><path d="M12 2s6.5 7 6.5 12a6.5 6.5 0 0 1-13 0C5.5 9 12 2 12 2Z"/><path d="M9 14a3 3 0 0 0 3 3"/></symbol>
+  <symbol id="i-index" viewBox="0 0 24 24"><path d="M4 20V11M10 20V4M16 20v-8M22 20H2M4 11l6-4 6 5 5-8"/></symbol>
+  <symbol id="i-stocks" viewBox="0 0 24 24"><path d="M4 21V7l8-4v18M12 9h8v12M2 21h20M7 10h2M7 14h2M7 18h2M16 13h1M16 17h1"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 17l9 5 9-5"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="m2.5 7.5 9.5 6 9.5-6"/></symbol>
+  <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10Z"/><path d="M8 9h8M8 13h5"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4 20-7Z"/><path d="M22 2 11 13"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></symbol>
+  <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2.5"/><path d="M8 21h8M12 17v4"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18.5h2"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M10 11H6a2 2 0 0 1-2-2V7a3 3 0 0 1 3-3h1a2 2 0 0 1 2 2v5ZM10 11c0 5-1.5 8-5 9M20 11h-4a2 2 0 0 1-2-2V7a3 3 0 0 1 3-3h1a2 2 0 0 1 2 2v5ZM20 11c0 5-1.5 8-5 9"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0ZM12 9v4M12 17h.01"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-apple" viewBox="0 0 24 24"><path d="M16.6 12.9c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.9-1.5-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.7 2.2-1.6 2.7-.4 6.8 1.1 9 .8 1.1 1.6 2.3 2.8 2.2 1.1 0 1.6-.7 2.9-.7 1.4 0 1.8.7 2.9.7 1.2 0 2-1.1 2.7-2.1.9-1.2 1.2-2.4 1.2-2.5-.1 0-2-.8-2-3.5ZM14.3 5.9c.6-.7 1-1.8 1-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.7-1 2.8 1 .1 2.1-.5 2.7-1.3Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-android" viewBox="0 0 24 24"><path d="M5 9h14v8a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V9ZM7 9a5 5 0 0 1 10 0M8 5.5 6.5 3M16 5.5 17.5 3M8.5 13.5h.01M15.5 13.5h.01M3 11.5v4.5M21 11.5v4.5M9 19v2.5M15 19v2.5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-id" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2.5"/><circle cx="8" cy="10.5" r="2"/><path d="M4.5 16.5a4 4 0 0 1 7 0M14 9h5M14 13h5M14 17h3"/></symbol>
+  <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 9 12 4l9 5M5 10v8M10 10v8M14 10v8M19 10v8M3 21h18M3 9h18"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20M6 15h4"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="13" rx="2.5"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 12h20"/></symbol>
+  <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
+  <symbol id="i-radar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 12 19 5M12 3v2M21 12h-2M12 21v-2M3 12h2"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<!-- ============ Risk notice ============ -->
+<div class="risk-bar" role="note">
+  <p><strong>风险提示：</strong>差价合约（CFD）是复杂的杠杆产品，存在快速亏损的高风险。交易前请充分了解产品机制与风险，切勿投入无法承受损失的资金。<span class="risk-extra">本网站行情与收益数据均为界面示意，不构成投资建议。</span></p>
+</div>
+
+<!-- ============ Utility bar ============ -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div class="topbar-left">
+      <a href="#accounts">个人客户</a>
+      <a href="#security">机构合作</a>
+      <a href="#faq">帮助中心</a>
+      <button type="button" class="topbar-chat" data-chat-open>在线客服</button>
+    </div>
+    <div class="topbar-right">
+      <button type="button" class="btn-top-account" data-open="account" data-type="real">开设真实账户</button>
+      <button type="button" class="btn-top-login" data-open="login">登录</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ Main navigation ============ -->
+<header class="main-nav" id="navbar">
+  <div class="container nav-inner">
+    <a class="brand" href="#home" aria-label="RSFINANCE 首页">
+      <img src="assets/images/logo-wordmark.png" alt="RSFINANCE" width="1200" height="239">
+    </a>
+
+    <nav class="menu" id="primaryMenu" aria-label="主导航">
+      <a href="#products" class="nav-link">交易产品</a>
+      <a href="#platforms" class="nav-link">交易平台</a>
+      <a href="#accounts" class="nav-link">账户类型</a>
+      <a href="#security" class="nav-link">安全与保障</a>
+      <a href="#academy" class="nav-link">交易学院</a>
+      <a href="#faq" class="nav-link">帮助中心</a>
+      <div class="mobile-extra">
+        <button type="button" class="btn btn-primary btn-block" data-open="account" data-type="real">开设真实账户</button>
+        <button type="button" class="btn btn-ghost btn-block" data-open="account" data-type="demo">开设模拟账户</button>
+        <button type="button" class="mobile-login" data-open="login">已有账户？立即登录</button>
+        <div class="mobile-lang"><svg class="ico"><use href="#i-globe"></use></svg> 简体中文</div>
+      </div>
+    </nav>
+
+    <div class="nav-actions">
+      <button type="button" class="lang-btn" data-toast="当前站点语言：简体中文（更多语言即将上线）" aria-label="切换语言：当前为简体中文">
+        <svg class="ico"><use href="#i-globe"></use></svg><span>简体中文</span>
+      </button>
+      <button type="button" class="prime-btn" data-open="account" data-type="real" data-account="ecn">RS PRIME</button>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-controls="primaryMenu" aria-expanded="false">
+        <svg class="ico ico-menu"><use href="#i-menu"></use></svg>
+        <svg class="ico ico-close"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="nav-overlay" id="navOverlay" hidden></div>
+
+<main id="main">
+
+  <!-- ============ HERO CAROUSEL ============ -->
+  <section class="hero" id="home" aria-roledescription="carousel" aria-label="RSFINANCE 核心服务">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-grid"></div>
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+      <div class="orb orb-c"></div>
+    </div>
+
+    <div class="hero-slides" id="heroSlides">
+
+      <!-- Slide 1 -->
+      <article class="hero-slide is-active" data-slide="0" data-theme="cyan" aria-label="1 / 4：掌控交易，闪耀未来">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <span class="hero-eyebrow"><i></i>RSFINANCE · 全球多资产交易平台</span>
+            <h1><span>掌控交易</span><span class="grad-text">闪耀未来</span></h1>
+            <p class="hero-sub">融合机构级执行科技与极简交易体验，一个账户探索外汇、贵金属、大宗商品、指数、股票与 ETF 的全球机遇，迈向交易新高度。</p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary btn-lg" data-open="account" data-type="real">开设真实账户<svg class="ico"><use href="#i-arrow"></use></svg></button>
+              <button type="button" class="btn btn-ghost btn-lg" data-open="account" data-type="demo">开设模拟账户</button>
+            </div>
+            <div class="hero-trust">
+              <div><b><em>5</em> 大</b><span>资产类别</span></div>
+              <div><b><em>7</em>×24</b><span>多语言支持</span></div>
+              <div><b>&lt;<em>30</em>ms*</b><span>订单执行延迟</span></div>
+            </div>
+          </div>
+
+          <div class="hero-visual scene-terminal" aria-hidden="true">
+            <img class="scene-watermark" src="assets/images/logo-emblem.png" alt="">
+            <div class="scene-ring"></div>
+            <div class="glass-card terminal-main">
+              <div class="terminal-top">
+                <span class="win-dots"><i></i><i></i><i></i></span>
+                <span class="terminal-title">RSFINANCE Terminal</span>
+                <span class="chip chip-demo">模拟账户</span>
+              </div>
+              <div class="terminal-symbol">
+                <span class="sym-badge gold">Au</span>
+                <div class="sym-name"><strong>XAU/USD</strong><span>黄金现货 · 贵金属</span></div>
+                <div class="sym-price"><b>2,684.32</b><span class="chg up">▲ +1.26%</span></div>
+              </div>
+              <div class="terminal-tools">
+                <div class="tf-row"><span class="on">1H</span><span>4H</span><span>1D</span><span>1W</span></div>
+                <div class="ind-row"><i class="dot-up"></i>上涨 <i class="dot-down"></i>下跌 <span class="ma-tag">MA5</span></div>
+              </div>
+              <div class="chart-box" data-chart="hero"></div>
+              <div class="terminal-stats">
+                <div><span>今开</span><b>2,651.20</b></div>
+                <div><span>最高</span><b>2,691.08</b></div>
+                <div><span>最低</span><b>2,646.30</b></div>
+                <div><span>成交量</span><b>18.6K</b></div>
+              </div>
+            </div>
+
+            <div class="glass-card float-card ticket-card">
+              <div class="ticket-head"><span>快速下单</span><i class="live-dot">LIVE</i></div>
+              <div class="ticket-quote">
+                <div class="tq-sell"><span>卖出</span><b>2,684.12</b></div>
+                <div class="tq-buy"><span>买入</span><b>2,684.32</b></div>
+              </div>
+              <div class="ticket-lot"><span>交易手数</span><div class="stepper"><i>−</i><b>0.10</b><i>+</i></div></div>
+              <div class="ticket-btn">买入 XAU/USD</div>
+            </div>
+
+            <div class="glass-card float-card alert-card">
+              <span class="alert-ico"><svg class="ico"><use href="#i-bell"></use></svg></span>
+              <div><b>价格提醒已触发</b><small>XAU/USD 突破 2,680.00</small></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Slide 2 -->
+      <article class="hero-slide style-italic" data-slide="1" data-theme="blue" aria-label="2 / 4：跟随策略，掌控自如">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <span class="hero-eyebrow"><i></i>RS COPY · 智能跟单交易</span>
+            <h1><span>跟随策略，</span><span class="grad-text">掌控自如。</span></h1>
+            <p class="hero-sub">无需时刻盯盘。多维度筛选全球交易高手的公开策略，按您的风险偏好一键跟随，让专业策略为您的交易组合增添一种可能。</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary btn-lg" href="#platforms" data-platform-jump="copy">了解 RS Copy<svg class="ico"><use href="#i-arrow"></use></svg></a>
+              <button type="button" class="btn btn-ghost btn-lg" data-open="account" data-type="demo">体验模拟跟单</button>
+            </div>
+            <div class="hero-trust">
+              <div><b><em>多</em>策略</b><span>多维度筛选</span></div>
+              <div><b><em>灵活</em>跟随</b><span>按比例 / 固定手数</span></div>
+              <div><b><em>一键</em>风控</b><span>随时暂停跟随</span></div>
+            </div>
+          </div>
+
+          <div class="hero-visual scene-copy" aria-hidden="true">
+            <img class="scene-watermark" src="assets/images/logo-emblem.png" alt="">
+            <div class="scene-ring"></div>
+            <div class="glass-card master-card">
+              <div class="mc-head">
+                <span class="mc-avatar">LC</span>
+                <div class="mc-name"><strong>L. Chen</strong><span>黄金波段 · 稳健增长型</span></div>
+                <span class="mc-rank">#1 明星交易员</span>
+              </div>
+              <div class="mc-chart spark-host" data-spark="master"></div>
+              <div class="mc-stats">
+                <div><span>近 12 月收益*</span><b class="up">+32.4%</b></div>
+                <div><span>胜率</span><b>68%</b></div>
+                <div><span>跟随者</span><b>1,248</b></div>
+              </div>
+            </div>
+
+            <div class="copier-stack">
+              <div class="glass-card copier-card">
+                <span class="cp-avatar">A</span>
+                <div class="cp-meta"><b>Copier 01</b><span>已跟随 3 个月</span></div>
+                <div class="cp-spark spark-host" data-spark="copier1"></div>
+                <span class="chip chip-live">跟随中</span>
+              </div>
+              <div class="glass-card copier-card">
+                <span class="cp-avatar cp-b">M</span>
+                <div class="cp-meta"><b>Copier 02</b><span>已跟随 5 个月</span></div>
+                <div class="cp-spark spark-host" data-spark="copier2"></div>
+                <span class="chip chip-live">跟随中</span>
+              </div>
+              <div class="glass-card copier-card">
+                <span class="cp-avatar cp-c">J</span>
+                <div class="cp-meta"><b>Copier 03</b><span>已跟随 2 个月</span></div>
+                <div class="cp-spark spark-host" data-spark="copier3"></div>
+                <span class="chip chip-live">跟随中</span>
+              </div>
+            </div>
+
+            <div class="glass-card float-card copy-summary">
+              <div class="cs-head"><span>我的跟单组合</span><b>运行中</b></div>
+              <div class="cs-row"><span>黄金波段</span><div class="cs-bar"><i style="width:46%"></i></div><em>46%</em></div>
+              <div class="cs-row"><span>指数趋势</span><div class="cs-bar"><i style="width:32%"></i></div><em>32%</em></div>
+              <div class="cs-row"><span>外汇套利</span><div class="cs-bar"><i style="width:22%"></i></div><em>22%</em></div>
+            </div>
+            <span class="scene-disclaimer">跟单示例数据仅为界面演示，过往表现不代表未来收益。</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Slide 3 -->
+      <article class="hero-slide theme-gold" data-slide="2" data-theme="gold" aria-label="3 / 4：何必等市场开盘？黄金全天候交易">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <span class="hero-eyebrow"><i></i>GOLD 7×24 · 黄金差价合约</span>
+            <h1><span>何必等市场开盘？</span><span class="grad-text">黄金全天候交易*</span></h1>
+            <p class="hero-sub">一周七天，随时应对全球市场波动。无论央行决议、非农数据还是隔夜行情，黄金差价合约始终在您的交易清单里，不错过每一个关键价位。</p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-gold btn-lg" data-open="account" data-type="real" data-symbol="XAU/USD">交易黄金差价合约<svg class="ico"><use href="#i-arrow"></use></svg></button>
+              <button type="button" class="btn btn-ghost btn-lg" data-open="account" data-type="demo">用模拟账户体验</button>
+            </div>
+            <div class="hero-trust">
+              <div><b><em>7</em> 天</b><span>交易时段覆盖*</span></div>
+              <div><b><em>24</em> 小时</b><span>应对全球行情</span></div>
+              <div><b><em>1</em> 个账户</b><span>贯通多类资产</span></div>
+            </div>
+          </div>
+
+          <div class="hero-visual scene-gold" aria-hidden="true">
+            <img class="scene-watermark" src="assets/images/logo-emblem.png" alt="">
+            <div class="gold-halo"></div>
+            <div class="glass-card gold-main">
+              <div class="gold-top">
+                <span class="sym-badge gold">Au</span>
+                <div class="sym-name"><strong>XAU/USD</strong><span>黄金现货 · 7×24 交易*</span></div>
+                <span class="badge-247">24 / 7</span>
+              </div>
+              <div class="gold-price"><b>2,684.32</b><span class="chg up">▲ +1.26%</span><small>今日 +33.48</small></div>
+              <div class="chart-box gold-chart" data-chart="gold"></div>
+              <div class="week-strip">
+                <span><i></i>周一</span><span><i></i>周二</span><span><i></i>周三</span><span><i></i>周四</span><span><i></i>周五</span><span class="wk-end"><i></i>周六</span><span class="wk-end"><i></i>周日</span>
+              </div>
+            </div>
+            <div class="glass-card float-card gold-note">
+              <span class="note-ico"><svg class="ico"><use href="#i-bell"></use></svg></span>
+              <div><b>周末也能交易</b><small>周五收盘后，黄金差价合约照常在线*</small></div>
+            </div>
+            <div class="gold-bars">
+              <i></i><i></i><i></i>
+            </div>
+            <span class="scene-disclaimer">*黄金 7×24 交易时段及流动性以平台实际安排为准。</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Slide 4 -->
+      <article class="hero-slide" data-slide="3" data-theme="cyan" aria-label="4 / 4：前沿科技，尽在指尖">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <span class="hero-eyebrow"><i></i>RSFINANCE APP · 移动端交易</span>
+            <h1><span>前沿交易科技，</span><span class="grad-text">尽在指尖。</span></h1>
+            <p class="hero-sub">行情、图表、下单与账户管理，一部手机全部搞定。原生流畅体验与智能到价提醒，让您无论身在何处，都能从容把握市场节奏。</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary btn-lg" href="#platforms" data-platform-jump="app">探索交易平台<svg class="ico"><use href="#i-arrow"></use></svg></a>
+              <a class="btn btn-ghost btn-lg" href="#accounts">查看账户类型</a>
+            </div>
+            <div class="hero-trust">
+              <div><b><em>iOS</em> / Android</b><span>双端覆盖*</span></div>
+              <div><b><em>多</em>设备</b><span>自选与账户同步</span></div>
+              <div><b><em>7</em>×24</b><span>行情推送</span></div>
+            </div>
+          </div>
+
+          <div class="hero-visual scene-app" aria-hidden="true">
+            <img class="scene-watermark" src="assets/images/logo-emblem.png" alt="">
+            <div class="app-backdrop glass-card">
+              <div class="ab-head"><span>自选组合</span><span class="chg up">▲ +2.34%</span></div>
+              <div class="ab-chart spark-host" data-spark="appbg"></div>
+              <div class="ab-foot"><span>XAU/USD</span><b>2,684.32</b></div>
+            </div>
+            <div class="phone-mock">
+              <div class="phone-frame">
+                <div class="phone-notch"></div>
+                <div class="phone-screen">
+                  <div class="app-top">
+                    <img src="assets/images/logo-wordmark.png" alt="RSFINANCE">
+                    <span class="app-avatar">N</span>
+                  </div>
+                  <div class="app-balance">
+                    <span>模拟账户净值</span>
+                    <b>$ 100,000.00</b>
+                    <small class="up">▲ +2.34% 本周</small>
+                  </div>
+                  <div class="app-actions">
+                    <div><i><svg class="ico"><use href="#i-plus"></use></svg></i>入金</div>
+                    <div><i><svg class="ico"><use href="#i-spread"></use></svg></i>交易</div>
+                    <div><i><svg class="ico"><use href="#i-arrow-up"></use></svg></i>出金</div>
+                  </div>
+                  <div class="app-watch">
+                    <div class="aw-head"><b>自选行情</b><span>全部</span></div>
+                    <div class="aw-row"><div><b>XAU/USD</b><span>黄金现货</span></div><div class="aw-price"><b>2,684.32</b><span class="up">+1.26%</span></div></div>
+                    <div class="aw-row"><div><b>EUR/USD</b><span>欧元 / 美元</span></div><div class="aw-price"><b>1.08426</b><span class="up">+0.18%</span></div></div>
+                    <div class="aw-row"><div><b>NAS100</b><span>纳斯达克 100</span></div><div class="aw-price"><b>21,482.6</b><span class="down">-0.22%</span></div></div>
+                  </div>
+                  <div class="app-chart spark-host" data-spark="phone"></div>
+                  <div class="app-tabbar"><span class="on">行情</span><span>交易</span><span>跟单</span><span>我的</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="glass-card float-card app-pill ap-1"><span class="pill-ico"><svg class="ico"><use href="#i-bolt"></use></svg></span><div><b>一键下单</b><small>三步完成交易</small></div></div>
+            <div class="glass-card float-card app-pill ap-2"><span class="pill-ico"><svg class="ico"><use href="#i-bell"></use></svg></span><div><b>到价提醒</b><small>不错过关键价位</small></div></div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="hero-controls">
+      <div class="container hero-controls-inner">
+        <div class="hero-progress" id="heroDots" role="tablist" aria-label="选择轮播内容"></div>
+        <div class="hero-nav">
+          <span class="hero-count" aria-hidden="true"><b id="heroCurrent">01</b> / 04</span>
+          <button type="button" class="hero-arrow" id="heroPrev" aria-label="上一张"><svg class="ico"><use href="#i-chevron-left"></use></svg></button>
+          <button type="button" class="hero-arrow" id="heroNext" aria-label="下一张"><svg class="ico"><use href="#i-chevron-right"></use></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARKET TAPE ============ -->
+  <section class="market-tape" aria-label="市场行情速览">
+    <div class="container tape-inner">
+      <div class="tape-label">
+        <span class="pulse-dot"></span>
+        <div><b>市场速览</b><small>示意数据 · 非实时报价</small></div>
+      </div>
+      <div class="tape-viewport">
+        <div class="tape-track" id="tapeTrack"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUCTS ============ -->
+  <section class="section products" id="products">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">热门交易产品 · MARKETS</span>
+        <h2>五大资产类别，<span class="grad-text-cyan">数千种交易机会</span></h2>
+        <p>从主要货币对到黄金、原油、全球指数与知名企业股票，把您关注的市场，放进同一个交易账户。</p>
+      </div>
+
+      <div class="product-tabs reveal" id="productTabs" role="tablist" aria-label="交易产品类别">
+        <button type="button" class="ptab is-active" role="tab" aria-selected="true" data-category="fx"><svg class="ico"><use href="#i-forex"></use></svg>外汇</button>
+        <button type="button" class="ptab" role="tab" aria-selected="false" data-category="metals"><svg class="ico"><use href="#i-coin"></use></svg>贵金属</button>
+        <button type="button" class="ptab" role="tab" aria-selected="false" data-category="commodities"><svg class="ico"><use href="#i-oil"></use></svg>大宗商品</button>
+        <button type="button" class="ptab" role="tab" aria-selected="false" data-category="indices"><svg class="ico"><use href="#i-index"></use></svg>指数</button>
+        <button type="button" class="ptab" role="tab" aria-selected="false" data-category="shares"><svg class="ico"><use href="#i-stocks"></use></svg>股票</button>
+        <button type="button" class="ptab" role="tab" aria-selected="false" data-category="etf"><svg class="ico"><use href="#i-layers"></use></svg>ETF</button>
+      </div>
+
+      <div class="products-layout reveal">
+        <div class="quote-panel">
+          <div class="quote-head">
+            <div class="quote-title"><span class="dot-live"></span>热门交易产品<span class="sep">/</span><b id="prodCatLabel">外汇</b></div>
+            <span class="quote-note"><svg class="ico"><use href="#i-clock"></use></svg>报价为示意数据</span>
+          </div>
+          <div class="quote-table-wrap">
+            <table class="quote-table">
+              <thead>
+                <tr><th>产品</th><th class="num">卖出价</th><th class="num">买入价</th><th class="num">24H 变动</th><th><span class="sr-only">操作</span></th></tr>
+              </thead>
+              <tbody id="quoteBody"></tbody>
+            </table>
+          </div>
+          <div class="quote-foot">
+            <span class="quote-time"><svg class="ico"><use href="#i-clock"></use></svg>交易时间：<b id="prodTime">24×5</b></span>
+            <button type="button" class="text-link light" data-open="account" data-type="real">查看全部产品<svg class="ico"><use href="#i-arrow"></use></svg></button>
+          </div>
+        </div>
+
+        <aside class="spot-card" id="spotCard" aria-live="polite">
+          <div class="spot-top"><span class="spot-tag">焦点产品</span><span class="chip chip-demo">模拟行情</span></div>
+          <div class="spot-symbol">
+            <span class="spot-icon" id="spotIcon"><svg class="ico"><use href="#i-coin"></use></svg></span>
+            <div><h3 id="spotTitle">XAU/USD</h3><p id="spotSub">黄金 / 美元</p></div>
+            <span class="chg-pill up" id="spotChg">▲ +0.86%</span>
+          </div>
+          <div class="spot-price"><b id="spotPrice">2,684.32</b><span>参考价（USD）</span></div>
+          <div class="spot-chart spark-host" id="spotChart"></div>
+          <p class="spot-desc" id="spotDesc">黄金现货是全球交易最活跃的贵金属品种之一，兼具避险属性与趋势机会，适合关注宏观周期与地缘风险的交易者。</p>
+          <div class="spot-specs" id="spotSpecs"></div>
+          <button type="button" class="btn btn-primary btn-block" data-open="account" data-type="real" id="spotBtn">交易 <span id="spotBtnSym">XAU/USD</span><svg class="ico"><use href="#i-arrow"></use></svg></button>
+        </aside>
+      </div>
+
+      <p class="fineprint light reveal">*以上点差、杠杆、价格与涨跌幅均为界面示意数据，非实时市场报价；实际交易条件以账户类型、市场行情及平台披露为准。</p>
+    </div>
+  </section>
+
+  <!-- ============ ADVANTAGES ============ -->
+  <section class="section section-light advantages" id="why">
+    <div class="container">
+      <div class="section-head split reveal">
+        <div>
+          <span class="eyebrow dark">我们的优势 · WHY RSFINANCE</span>
+          <h2>专业实力，<br>让每一笔交易更从容</h2>
+        </div>
+        <p>打造以客户为核心、简单易用的交易体验。从报价到执行，从入金到支持，每一个环节都围绕交易者的真实需求反复打磨。</p>
+      </div>
+
+      <div class="adv-grid">
+        <article class="adv-card adv-feature reveal">
+          <div class="adv-feature-copy">
+            <span class="adv-icon"><svg class="ico"><use href="#i-bolt"></use></svg></span>
+            <span class="adv-kicker">极速执行</span>
+            <h3><em>&lt; 30</em> ms <small>平均订单执行延迟*</small></h3>
+            <p>接入全球优质流动性，智能订单路由在毫秒之间完成撮合。快速成交，让每一次交易更从容、更有信心。</p>
+          </div>
+          <div class="exec-viz" aria-hidden="true">
+            <div class="exec-head"><span>订单路由</span><b>已成交 · 28ms</b></div>
+            <div class="exec-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="exec-flow"><span>下单</span><i></i><span>流动性池</span><i></i><span>成交</span></div>
+          </div>
+        </article>
+
+        <article class="adv-card reveal" style="--d:.08s">
+          <div class="adv-head"><span class="adv-icon"><svg class="ico"><use href="#i-spread"></use></svg></span><span class="adv-kicker">具竞争力的点差</span></div>
+          <h3 class="adv-metric">低至 <em>0.6</em> 点*</h3>
+          <p>高效透明的定价体系，帮助更具成本效率的交易策略，让持仓成本清晰可控。</p>
+          <div class="mini-spread" aria-hidden="true">
+            <div><span>EUR/USD</span><i>0.6</i></div>
+            <div><span>XAU/USD</span><i>1.8</i></div>
+            <div><span>US30</span><i>1.2</i></div>
+          </div>
+        </article>
+
+        <article class="adv-card reveal" style="--d:.05s">
+          <div class="adv-head"><span class="adv-icon"><svg class="ico"><use href="#i-leverage"></use></svg></span><span class="adv-kicker">灵活杠杆</span></div>
+          <h3 class="adv-metric">1:1 <small>至</small> 1:400*</h3>
+          <p>选择最契合您策略与风险承受能力的杠杆，在攻守之间留有余地。</p>
+          <div class="lev-visual" aria-hidden="true"><span>保守</span><div class="lev-track"><i></i></div><span>进取</span></div>
+        </article>
+
+        <article class="adv-card reveal" style="--d:.1s">
+          <div class="adv-head"><span class="adv-icon"><svg class="ico"><use href="#i-wallet"></use></svg></span><span class="adv-kicker">便捷出入金</span></div>
+          <h3 class="adv-metric">多渠道 <small>顺畅存取</small></h3>
+          <p>简洁高效的资金存取流程，进度实时可查，操作更轻松。</p>
+          <div class="pay-chips" aria-hidden="true"><span><svg class="ico"><use href="#i-bank"></use></svg>银行转账</span><span><svg class="ico"><use href="#i-card"></use></svg>电子钱包</span><span>本地支付</span></div>
+        </article>
+
+        <article class="adv-card reveal" style="--d:.15s">
+          <div class="adv-head"><span class="adv-icon"><svg class="ico"><use href="#i-headset"></use></svg></span><span class="adv-kicker">7×24 多语言支持</span></div>
+          <h3 class="adv-metric"><em>7</em>×24 <small>随时响应</small></h3>
+          <p>随时随地，以您熟悉的语言获得协助。专属客户经理与在线支持团队随时待命。</p>
+          <div class="lang-chips" aria-hidden="true"><span class="on">中文</span><span>English</span><span>العربية</span><span>Español</span></div>
+        </article>
+
+        <article class="adv-card adv-wide reveal">
+          <div class="adv-wide-main">
+            <span class="adv-icon"><svg class="ico"><use href="#i-shield"></use></svg></span>
+            <div>
+              <span class="adv-kicker">多重监管保障</span>
+              <h3>把安全与合规，放在每一次创新之前</h3>
+              <p>RSFINANCE 持续完善合规与风控体系，在运营地适用的法律与监管框架下稳健经营，让您的每一笔交易都有章可循。</p>
+            </div>
+          </div>
+          <div class="adv-wide-side">
+            <div class="aws-grid">
+              <span><svg class="ico"><use href="#i-database"></use></svg>客户资金隔离*</span>
+              <span><svg class="ico"><use href="#i-shield"></use></svg>负余额保护*</span>
+              <span><svg class="ico"><use href="#i-radar"></use></svg>实时风险监测</span>
+              <span><svg class="ico"><use href="#i-lock"></use></svg>双重身份验证</span>
+            </div>
+            <a href="#security" class="text-link dark">了解安全与保障<svg class="ico"><use href="#i-arrow"></use></svg></a>
+          </div>
+        </article>
+      </div>
+
+      <p class="fineprint dark reveal">*以上执行速度、点差、杠杆及保障措施的数值为典型市场条件下的示意说明，实际结果以账户类型、市场行情、流动性及适用法律与客户协议为准。</p>
+    </div>
+  </section>
+
+  <!-- ============ PLATFORMS ============ -->
+  <section class="section platforms" id="platforms">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">交易平台 · TRADING TECHNOLOGY</span>
+        <h2>前沿交易科技，<span class="grad-text-cyan">尽在指尖</span></h2>
+        <p>借助直观的界面与专业分析工具精准制定策略。从桌面终端到网页与移动端，一套账户贯通全场景，换设备不换体验。</p>
+      </div>
+
+      <div class="platform-shell reveal">
+        <div class="platform-rail" role="tablist" aria-label="选择交易平台">
+          <button type="button" class="platform-tab is-active" role="tab" aria-selected="true" data-platform="mt5">
+            <span class="pt-ico"><svg class="ico"><use href="#i-monitor"></use></svg></span>
+            <span class="pt-text"><b>MetaTrader 5</b><small>旗舰级多资产交易终端</small></span>
+            <svg class="ico pt-arrow"><use href="#i-chevron-right"></use></svg>
+          </button>
+          <button type="button" class="platform-tab" role="tab" aria-selected="false" data-platform="mt4">
+            <span class="pt-ico"><svg class="ico"><use href="#i-chart"></use></svg></span>
+            <span class="pt-text"><b>MetaTrader 4</b><small>经典稳定，广受欢迎</small></span>
+            <svg class="ico pt-arrow"><use href="#i-chevron-right"></use></svg>
+          </button>
+          <button type="button" class="platform-tab" role="tab" aria-selected="false" data-platform="web">
+            <span class="pt-ico"><svg class="ico"><use href="#i-globe"></use></svg></span>
+            <span class="pt-text"><b>Web Trader</b><small>浏览器直达，无需下载</small></span>
+            <svg class="ico pt-arrow"><use href="#i-chevron-right"></use></svg>
+          </button>
+          <button type="button" class="platform-tab" role="tab" aria-selected="false" data-platform="copy">
+            <span class="pt-ico"><svg class="ico"><use href="#i-users"></use></svg></span>
+            <span class="pt-text"><b>RS Copy</b><small>跟随高手策略，掌控自如</small></span>
+            <svg class="ico pt-arrow"><use href="#i-chevron-right"></use></svg>
+          </button>
+          <button type="button" class="platform-tab" role="tab" aria-selected="false" data-platform="app">
+            <span class="pt-ico"><svg class="ico"><use href="#i-phone"></use></svg></span>
+            <span class="pt-text"><b>移动端 App</b><small>随身行情与一站式交易</small></span>
+            <svg class="ico pt-arrow"><use href="#i-chevron-right"></use></svg>
+          </button>
+        </div>
+
+        <div class="platform-stage" id="platformStage" data-active="mt5">
+          <!-- MT5 -->
+          <div class="platform-panel is-active" data-panel="mt5" role="tabpanel">
+            <div class="pp-copy">
+              <span class="pp-tag">桌面端 · 旗舰之选</span>
+              <h3>MetaTrader 5</h3>
+              <p>功能更丰富的下一代交易终端。借助专业图表、技术指标与智能交易系统，把策略研究到执行的全过程握在手中。</p>
+              <ul class="pp-list">
+                <li><svg class="ico"><use href="#i-check"></use></svg>多周期图表与 80+ 技术指标</li>
+                <li><svg class="ico"><use href="#i-check"></use></svg>支持 EA 智能交易与策略回测</li>
+                <li><svg class="ico"><use href="#i-check"></use></svg>市场深度、一键交易与价格提醒</li>
+              </ul>
+              <button type="button" class="btn btn-primary" data-open="account" data-type="demo">用模拟账户体验<svg class="ico"><use href="#i-arrow"></use></svg></button>
+            </div>
+            <div class="pp-visual" aria-hidden="true">
+              <div class="viz-window">
+                <div class="vw-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="vw-title">XAU/USD · H1</span><span class="chip chip-demo">模拟账户</span></div>
+                <div class="vw-quote"><div><b>XAU/USD</b><span>黄金现货</span></div><div class="vw-price"><strong>2,684.32</strong><span class="chg up">▲ +1.26%</span></div></div>
+                <div class="vw-chart" data-chart="mt5"></div>
+                <div class="vw-foot"><span>O <b>2,651.20</b></span><span>H <b>2,691.08</b></span><span>L <b>2,646.30</b></span><span>C <b>2,684.32</b></span></div>
+              </div>
+              <span class="viz-chip vc-1"><svg class="ico"><use href="#i-bolt"></use></svg>一键交易</span>
+              <span class="viz-chip vc-2"><svg class="ico"><use href="#i-chart"></use></svg>80+ 指标</span>
+            </div>
+          </div>
+
+          <!-- MT4 -->
+          <div class="platform-panel" data-panel="mt4" role="tabpanel">
+            <div class="pp-copy">
+              <span class="pp-tag">桌面端 · 经典之选</span>
+              <h3>MetaTrader 4</h3>
+              <p>全球广受欢迎、易上手的交易平台。成熟稳定的订单体系与丰富的自定义指标生态，让交易回归简单、高效。</p>
+              <ul class="pp-list">
+                <li><svg class="ico"><use href="#i-check"></use></svg>成熟稳定的订单执行体系</li>
+                <li><svg class="ico"><use href="#i-check"></use></svg>丰富自定义指标、模板与脚本</li>
+                <li><svg class="ico"><use href="#i-check"></use></svg>轻量流畅，低配置设备也能运行</li>
+              </ul>
+              <button type="button" class="btn btn-primary" data-open="account" data-type="demo">用模拟账户体验<svg class="ico"><use href="#i-arrow"></use></svg></button>
+            </div>
+            <div class="pp-visual" aria-hidden="true">
+              <div class="viz-window">
+                <div class="vw-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="vw-title">EUR/USD · H4</span><span class="chip chip-demo">模拟账户</span></div>
+                <div class="vw-quote"><div><b>EUR/USD</b><span>欧元 / 美元</span></div><div class="vw-price"><strong>1.08426</strong><span class="chg up">▲ +0.18%</span></div></div>
+                <div class="vw-chart" data-chart="mt4"></div>
+                <div class="vw-foot"><span>O <b>1.08190</b></span><span>H <b>1.08510</b></span><span>L <b>1.08120</b></span><span>C <b>1.08426</b></span></div>
+              </div>
+              <span class="viz-chip vc-1"><svg class="ico"><use href="#i-chart"></use></svg>自定义模板</span>
+              <span class="viz-chip vc-2"><svg class="ico"><use href="#i-bolt"></use></svg>快速下单</span>
+            </div>
+          </div>
+
+          <!-- Web -->
+          <div class="platform-panel" data-panel="web" role="tabpanel">
+            <div class="pp-copy">
+              <span class="pp-tag">网页端 · 即开即用</span>
+              <h3>Web Trader</h3>
+              <p>网页端直击交易，无需下载安装任何软件。打开浏览器即可查看行情、管理持仓与下单，账户自选列表云端同步。</p>
+              <ul class="pp-list">
+                <li><svg class="ico"><use href="#i-check"></use></svg>浏览器直接交易，跨系统兼容</li>
+                <li><svg class="ico"><use href="#i-check"></use></svg>账户与自选列表云端实时同步</li>
+                <li><svg class="ico"><use href="#i-check"></use></svg>轻量界面设计，快速下单不等待</li>
+              </ul>
+              <button type="button" class="btn btn-primary" data-open="account" data-type="demo">用模拟账户体验<svg class="ico"><use href="#i-arrow"></use></svg></button>
+            </div>
+            <div class="pp-visual" aria-hidden="true">
+              <div class="viz-window viz-browser">
+                <div class="vw-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="vw-url">RSFINANCE Web Trader</span><span class="chip chip-demo">模拟账户</span></div>
+                <div class="vw-quote"><div><b>NAS100</b><span>纳斯达克 100 指数</span></div><div class="vw-price"><strong>21,482.6</strong><span class="chg down">▼ -0.22%</span></div></div>
+                <div class="vw-chart" data-chart="web"></div>
+                <div class="vw-foot"><span>O <b>21,530.0</b></span><span>H <b>21,560.4</b></span><span>L <b>21,431.2</b></span><span>C <b>21,482.6</b></span></div>
+              </div>
+              <span class="viz-chip vc-1"><svg class="ico"><use href="#i-globe"></use></svg>免安装</span>
+              <span class="viz-chip vc-2"><svg class="ico"><use href="#i-clock"></use></svg>云端同步</span>
+            </div>
+          </div>
+
+          <!-- Copy -->
+          <div class="platform-panel" data-panel="copy" role="tabpanel">
+            <div class="pp-copy">
+              <span class="pp-tag">跟单交易 · RS COPY</span>
+              <h3>RS Copy</h3>
+              <p>学习交易高手策略，轻松复制交易方案。通过收益稳定性、回撤、交易风格等多维度指标筛选交易员，构建属于自己的跟单组合。</p>
+              <ul class="pp-list">
+                <li><svg class="ico"><use href="#i-check"></use></svg>多维度筛选明星交易员</li>
+                <li><svg class="ico"><use href="#i-check"></use></svg>按比例或固定手数灵活跟随</li>
+                <li><svg class="ico"><use href="#i-check"></use></svg>实时风控，一键暂停或停止跟随</li>
+              </ul>
+              <button type="button" class="btn btn-primary" data-open="account" data-type="demo">体验模拟跟单<svg class="ico"><use href="#i-arrow"></use></svg></button>
+            </div>
+            <div class="pp-visual pp-copy-visual" aria-hidden="true">
+              <div class="glass-card mini-master">
+                <div class="mm-head"><span class="mc-avatar">LC</span><div><strong>L. Chen</strong><span>黄金波段 · 稳健增长型</span></div><span class="mc-rank">#1</span></div>
+                <div class="mm-stats"><div><span>近 12 月收益*</span><b class="up">+32.4%</b></div><div><span>胜率</span><b>68%</b></div><div><span>最大回撤</span><b>8.6%</b></div></div>
+                <div class="mm-chart spark-host" data-spark="copyMaster"></div>
+              </div>
+              <div class="mini-copiers">
+                <div class="glass-card mini-copier"><span class="cp-avatar">A</span><div><b>跟随者 01</b><small>按比例 · 1.0×</small></div><span class="chip chip-live">跟随中</span></div>
+                <div class="glass-card mini-copier"><span class="cp-avatar cp-b">M</span><div><b>跟随者 02</b><small>固定手数 · 0.2</small></div><span class="chip chip-live">跟随中</span></div>
+                <div class="glass-card mini-copier"><span class="cp-avatar cp-c">J</span><div><b>跟随者 03</b><small>按比例 · 0.5×</small></div><span class="chip chip-live">跟随中</span></div>
+              </div>
+              <span class="viz-chip vc-1"><svg class="ico"><use href="#i-shield"></use></svg>风险可控</span>
+            </div>
+          </div>
+
+          <!-- App -->
+          <div class="platform-panel" data-panel="app" role="tabpanel">
+            <div class="pp-copy">
+              <span class="pp-tag">移动端 · 随身交易</span>
+              <h3>RSFINANCE<br>移动端 App</h3>
+              <p>一站式顺滑交易，尽在指尖。实时行情、专业图表、一键下单与账户管理融为一体，重要行情推送不错过。</p>
+              <ul class="pp-list">
+                <li><svg class="ico"><use href="#i-check"></use></svg>实时行情、图表与一键下单</li>
+                <li><svg class="ico"><use href="#i-check"></use></svg>到价提醒与重要财经事件推送</li>
+                <li><svg class="ico"><use href="#i-check"></use></svg>模拟账户与真实账户自由切换</li>
+              </ul>
+              <div class="store-row">
+                <button type="button" class="store-btn" data-toast="App Store 下载链接即将开放，敬请期待"><svg class="ico ico-fill"><use href="#i-apple"></use></svg><span><small>下载于</small><b>App Store</b></span></button>
+                <button type="button" class="store-btn" data-toast="Android 下载链接即将开放，敬请期待"><svg class="ico"><use href="#i-android"></use></svg><span><small>获取于</small><b>Google Play</b></span></button>
+              </div>
+            </div>
+            <div class="pp-visual pp-app-visual" aria-hidden="true">
+              <div class="mini-phone">
+                <div class="mini-phone-screen">
+                  <div class="mp-top"><img src="assets/images/logo-wordmark.png" alt=""><span class="mp-ava">N</span></div>
+                  <div class="mp-balance"><span>模拟账户净值</span><b>$ 100,000.00</b><small class="up">▲ +2.34% 本周</small></div>
+                  <div class="mp-chart spark-host" data-spark="miniPhone"></div>
+                  <div class="mp-actions"><span>入金</span><span>交易</span><span>跟单</span></div>
+                </div>
+              </div>
+              <div class="glass-card float-card mp-pill mp-pill-1"><span class="pill-ico"><svg class="ico"><use href="#i-bell"></use></svg></span><div><b>到价提醒</b><small>XAU/USD 触及 2,680</small></div></div>
+              <div class="glass-card float-card mp-pill mp-pill-2"><span class="pill-ico"><svg class="ico"><use href="#i-bolt"></use></svg></span><div><b>一键下单</b><small>三步完成交易</small></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ACCOUNTS ============ -->
+  <section class="section section-light accounts" id="accounts">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow dark">账户类型 · ACCOUNT TYPES</span>
+        <h2>无论新手或资深，<br class="m-br">都有合适的起点</h2>
+        <p>两种账户对应不同的交易节奏与体量。先看清差异，再决定从哪一种开始。</p>
+      </div>
+
+      <div class="account-grid">
+        <article class="account-card reveal">
+          <div class="ac-top"><span class="ac-tag">STANDARD</span><span class="ac-pill">入门首选</span></div>
+          <h3>标准<em>账户</em></h3>
+          <p class="ac-for">适合刚开始交易、希望以较低门槛体验全球市场的投资者，小额交易更轻松。</p>
+          <div class="ac-metrics">
+            <div><span>点差</span><b>低至 1.3 点*</b></div>
+            <div><span>执行模式</span><b>市价执行</b></div>
+            <div><span>支持平台</span><b>MT4 / MT5 / Web / App</b></div>
+          </div>
+          <ul class="check-list">
+            <li><svg class="ico"><use href="#i-check"></use></svg>超低点差，成本清晰可控</li>
+            <li><svg class="ico"><use href="#i-check"></use></svg>极速执行，快速响应行情</li>
+            <li><svg class="ico"><use href="#i-check"></use></svg>无交易员干预，透明交易环境</li>
+            <li><svg class="ico"><use href="#i-check"></use></svg>负余额保护*</li>
+            <li><svg class="ico"><use href="#i-check"></use></svg>交易零佣金（指数除外）*</li>
+            <li><svg class="ico"><use href="#i-check"></use></svg>7×24 中文客户支持</li>
+          </ul>
+          <button type="button" class="btn btn-outline-navy btn-block btn-lg" data-open="account" data-type="real" data-account="standard">开设标准账户<svg class="ico"><use href="#i-arrow"></use></svg></button>
+        </article>
+
+        <article class="account-card featured reveal" style="--d:.1s">
+          <div class="ac-glow" aria-hidden="true"></div>
+          <div class="ac-top"><span class="ac-tag">ECN</span><span class="ac-pill gold">专业之选</span></div>
+          <h3>ECN <em>账户</em></h3>
+          <p class="ac-for">面向高交易量投资者、短线交易者与资管团队，以更窄点差对接市场流动性。</p>
+          <div class="ac-metrics">
+            <div><span>点差</span><b>低至 0.0 点* + 佣金</b></div>
+            <div><span>执行模式</span><b>极速撮合</b></div>
+            <div><span>支持平台</span><b>MT4 / MT5 / Web / App</b></div>
+          </div>
+          <ul class="check-list">
+            <li><svg class="ico"><use href="#i-check"></use></svg>超窄点差，直连上游流动性报价</li>
+            <li><svg class="ico"><use href="#i-check"></use></svg>极速执行，减少滑点干扰*</li>
+            <li><svg class="ico"><use href="#i-check"></use></svg>市场深度洞察，掌握真实流动性</li>
+            <li><svg class="ico"><use href="#i-check"></use></svg>透明交易环境，费用一目了然</li>
+            <li><svg class="ico"><use href="#i-check"></use></svg>负余额保护*</li>
+            <li><svg class="ico"><use href="#i-check"></use></svg>每手交易佣金具竞争力</li>
+          </ul>
+          <button type="button" class="btn btn-primary btn-block btn-lg" data-open="account" data-type="real" data-account="ecn">开设 ECN 账户<svg class="ico"><use href="#i-arrow"></use></svg></button>
+        </article>
+      </div>
+
+      <div class="account-note reveal">
+        <span class="an-ico"><svg class="ico"><use href="#i-info"></use></svg></span>
+        <p>还不确定选哪种？<button type="button" class="text-link dark" data-open="account" data-type="demo">先开一个模拟账户</button>，用 100,000 美元虚拟资金体验两种账户的交易环境，再决定您的起点。</p>
+      </div>
+      <p class="fineprint dark reveal">*点差、佣金、负余额保护及零佣金政策的适用范围与例外情形，以账户类型、适用法律及客户协议为准。</p>
+    </div>
+  </section>
+
+  <!-- ============ SECURITY ============ -->
+  <section class="section security" id="security">
+    <div class="security-bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-head split light reveal">
+        <div>
+          <span class="eyebrow">安全与保障 · TRUST &amp; SECURITY</span>
+          <h2>交易之外，更看重<br>账户背后的那份踏实</h2>
+        </div>
+        <p>RSFINANCE 将资金安全、透明与风险管理贯穿于每一个环节。我们相信，只有把基础做扎实，您才能更专注于自己的交易决策。</p>
+      </div>
+
+      <div class="security-grid">
+        <div class="vault-visual reveal" aria-hidden="true">
+          <img class="vault-watermark" src="assets/images/logo-emblem.png" alt="">
+          <div class="vault-ring vr-1"></div>
+          <div class="vault-ring vr-2"></div>
+          <div class="vault-ring vr-3"></div>
+          <div class="vault-shield"><svg class="ico"><use href="#i-shield"></use></svg></div>
+          <span class="vault-tag vt-1"><i></i>资金隔离</span>
+          <span class="vault-tag vt-2"><i></i>实时风控</span>
+          <span class="vault-tag vt-3"><i></i>加密传输</span>
+          <span class="vault-tag vt-4"><i></i>负余额保护*</span>
+        </div>
+
+        <div class="pillar-grid">
+          <article class="pillar-card reveal">
+            <span class="pillar-ico"><svg class="ico"><use href="#i-database"></use></svg></span>
+            <h3>客户资金隔离*</h3>
+            <p>客户资金与公司运营资金分别存放于独立账户，专款专用，并定期进行账务核对。</p>
+          </article>
+          <article class="pillar-card reveal" style="--d:.06s">
+            <span class="pillar-ico"><svg class="ico"><use href="#i-shield"></use></svg></span>
+            <h3>稳健的合规架构</h3>
+            <p>遵循各运营地适用的法律与监管要求，持续完善客户适当性管理、反洗钱与合规审查机制。</p>
+          </article>
+          <article class="pillar-card reveal" style="--d:.12s">
+            <span class="pillar-ico"><svg class="ico"><use href="#i-radar"></use></svg></span>
+            <h3>机构级风险管理</h3>
+            <p>实时监控账户敞口、保证金水平与异常交易行为，以多层风控机制维护公平透明的交易环境。</p>
+          </article>
+          <article class="pillar-card reveal" style="--d:.18s">
+            <span class="pillar-ico"><svg class="ico"><use href="#i-lock"></use></svg></span>
+            <h3>数据与隐私保护</h3>
+            <p>全站采用 TLS 加密传输、双重身份验证与最小权限访问控制，守护您的账户与个人信息安全。</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="trust-stats reveal">
+        <div><b>100<em>%</em></b><span>客户资金隔离*</span></div>
+        <div><b>7<em>×24</em></b><span>多语言客户支持</span></div>
+        <div><b>24<em>/7</em></b><span>风险与异常交易监测</span></div>
+        <div><b>5<em> 大</em></b><span>资产类别，一个账户</span></div>
+      </div>
+
+      <p class="fineprint light reveal">*客户资金隔离、负余额保护等安排的适用范围与条件，以您开户所在司法管辖区的适用法律、监管规定及客户协议为准。本页面不构成对任何司法管辖区居民的要约或招揽。</p>
+    </div>
+  </section>
+
+  <!-- ============ ACADEMY ============ -->
+  <section class="section section-light academy" id="academy">
+    <div class="container">
+      <div class="section-head split reveal">
+        <div>
+          <span class="eyebrow dark">交易学院 · INSIGHTS</span>
+          <h2>看懂市场，<br>才能走得更远</h2>
+        </div>
+        <p>从基础概念到交易纪律，我们用清晰易懂的内容，帮助您在进入市场之前先读懂规则、认识风险、建立自己的判断。</p>
+      </div>
+
+      <div class="article-grid">
+        <article class="article-card reveal">
+          <div class="article-cover cover-1">
+            <span class="ac-cat">入门指南</span>
+            <svg class="cover-art" viewBox="0 0 360 180" aria-hidden="true">
+              <g opacity=".28" stroke="currentColor" stroke-width="1"><path d="M20 45h320M20 90h320M20 135h320M90 20v140M180 20v140M270 20v140"/></g>
+              <g stroke="#ff6474" fill="#ff6474"><line x1="78" y1="108" x2="78" y2="152"/><rect x="70" y="120" width="16" height="22" rx="2"/><line x1="132" y1="84" x2="132" y2="132"/><rect x="124" y="96" width="16" height="26" rx="2"/><line x1="214" y1="58" x2="214" y2="112"/><rect x="206" y="72" width="16" height="28" rx="2"/><line x1="268" y1="42" x2="268" y2="96"/><rect x="260" y="54" width="16" height="30" rx="2"/></g>
+              <g stroke="#2bd9c9" fill="#2bd9c9"><line x1="104" y1="118" x2="104" y2="158"/><rect x="96" y="130" width="16" height="18" rx="2"/><line x1="160" y1="104" x2="160" y2="144"/><rect x="152" y="114" width="16" height="18" rx="2"/><line x1="240" y1="82" x2="240" y2="126"/><rect x="232" y="94" width="16" height="18" rx="2"/><line x1="300" y1="56" x2="300" y2="104"/><rect x="292" y="68" width="16" height="20" rx="2"/></g>
+              <path d="M62 146 C110 126 140 138 188 104 S262 84 312 42" fill="none" stroke="#39e7d7" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 7"/>
+              <text x="300" y="34" fill="#dffaf7" font-size="11" font-family="Arial" text-anchor="end">ASK</text>
+              <text x="300" y="150" fill="#9fb6d3" font-size="11" font-family="Arial" text-anchor="end">BID</text>
+            </svg>
+            <span class="ac-time">6 分钟阅读</span>
+          </div>
+          <div class="article-body">
+            <h3>新手如何看懂差价合约报价与点差</h3>
+            <p>从买入价、卖出价到点差成本，用一张图理清差价合约交易中最基础也最关键的概念。</p>
+            <button type="button" class="text-link dark" data-article="basics">阅读全文<svg class="ico"><use href="#i-arrow"></use></svg></button>
+          </div>
+        </article>
+
+        <article class="article-card reveal" style="--d:.08s">
+          <div class="article-cover cover-2">
+            <span class="ac-cat">市场解析</span>
+            <svg class="cover-art" viewBox="0 0 360 180" aria-hidden="true">
+              <g opacity=".25" stroke="currentColor" stroke-width="1"><circle cx="270" cy="72" r="42"/><circle cx="270" cy="72" r="64"/><circle cx="270" cy="72" r="86"/></g>
+              <path d="M24 140 C70 128 82 90 120 104 S168 124 196 82 S244 58 270 70 S310 48 338 30" fill="none" stroke="#ffd36a" stroke-width="3.5" stroke-linecap="round"/>
+              <circle cx="338" cy="30" r="6" fill="#ffe3a1"/>
+              <rect x="36" y="30" width="66" height="26" rx="8" fill="rgba(255,227,161,.14)" stroke="rgba(255,227,161,.45)"/>
+              <text x="69" y="47" fill="#ffe3a1" font-size="12" font-family="Arial" font-weight="700" text-anchor="middle">XAU/USD</text>
+              <text x="36" y="162" fill="#ffe3a1" font-size="12" font-family="Arial" letter-spacing="3">GOLD · 24/7</text>
+            </svg>
+            <span class="ac-time">8 分钟阅读</span>
+          </div>
+          <div class="article-body">
+            <h3>黄金 7×24 交易：如何应对隔夜与周末行情</h3>
+            <p>了解黄金在不同交易时段的波动特征，以及流动性与点差变化对短线与波段策略的影响。</p>
+            <button type="button" class="text-link dark" data-article="gold">阅读全文<svg class="ico"><use href="#i-arrow"></use></svg></button>
+          </div>
+        </article>
+
+        <article class="article-card reveal" style="--d:.16s">
+          <div class="article-cover cover-3">
+            <span class="ac-cat">交易纪律</span>
+            <svg class="cover-art" viewBox="0 0 360 180" aria-hidden="true">
+              <g opacity=".22" stroke="currentColor" stroke-width="1"><path d="M0 44h360M0 90h360M0 136h360"/></g>
+              <rect x="42" y="38" width="276" height="104" rx="16" fill="rgba(8,20,44,.55)" stroke="rgba(143,180,255,.45)"/>
+              <circle cx="76" cy="70" r="12" fill="rgba(54,230,212,.18)" stroke="#36e6d4" stroke-width="2"/><path d="m70 70 4 4 8-9" fill="none" stroke="#36e6d4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="100" y="62" width="108" height="8" rx="4" fill="rgba(255,255,255,.65)"/><rect x="100" y="76" width="66" height="5" rx="2.5" fill="rgba(255,255,255,.25)"/>
+              <circle cx="76" cy="110" r="12" fill="rgba(76,124,255,.18)" stroke="#7da0ff" stroke-width="2"/><path d="m70 110 4 4 8-9" fill="none" stroke="#7da0ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="100" y="102" width="86" height="8" rx="4" fill="rgba(255,255,255,.65)"/><rect x="100" y="116" width="126" height="5" rx="2.5" fill="rgba(255,255,255,.25)"/>
+              <rect x="248" y="54" width="46" height="72" rx="10" fill="rgba(54,230,212,.1)" stroke="rgba(54,230,212,.4)"/><path d="M258 102l8-14 7 8 10-18" fill="none" stroke="#36e6d4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="ac-time">5 分钟阅读</span>
+          </div>
+          <div class="article-body">
+            <h3>从模拟到真实账户：建立第一套交易纪律</h3>
+            <p>模拟账户盈利不等于真实账户稳定。入场之前，先为自己的交易写下清晰的风险边界。</p>
+            <button type="button" class="text-link dark" data-article="discipline">阅读全文<svg class="ico"><use href="#i-arrow"></use></svg></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section faq" id="faq">
+    <div class="container faq-layout">
+      <div class="faq-intro reveal">
+        <span class="eyebrow">帮助中心 · FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于开户、入金、交易与账户安全，这里整理了您最常问到的问题。如果仍有疑问，欢迎随时联系在线客服。</p>
+        <div class="support-card">
+          <span class="sc-ico"><svg class="ico"><use href="#i-headset"></use></svg></span>
+          <div>
+            <h3>仍需帮助？</h3>
+            <p>在线客服 7×24 小时为您服务，支持简体中文。</p>
+            <button type="button" class="btn btn-primary" data-chat-open>联系在线客服<svg class="ico"><use href="#i-message"></use></svg></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-list reveal">
+        <div class="faq-item is-open">
+          <button type="button" class="faq-q" aria-expanded="true"><span class="faq-num">01</span><span class="faq-text">如何在 RSFINANCE 开设账户？</span><i class="faq-plus"></i></button>
+          <div class="faq-a"><div><p>点击页面中的「开设真实账户」或「开设模拟账户」，填写基本资料并完成风险测评与身份验证。真实账户需按适用要求提交身份及地址证明；模拟账户无需入金，开通后即可使用虚拟资金熟悉平台功能与交易流程。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false"><span class="faq-num">02</span><span class="faq-text">真实账户和模拟账户有什么区别？</span><i class="faq-plus"></i></button>
+          <div class="faq-a"><div><p>模拟账户使用虚拟资金，让您在无真实资金风险的环境中熟悉下单、图表与风控功能；真实账户使用您的自有资金，交易结果涉及实际盈亏。两者的市场报价来源一致，但真实交易还会受到流动性、滑点及市场情绪等因素影响。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false"><span class="faq-num">03</span><span class="faq-text">可以在 RSFINANCE 交易哪些产品？</span><i class="faq-plus"></i></button>
+          <div class="faq-a"><div><p>一个账户即可探索外汇、贵金属、大宗商品、全球指数、股票及 ETF 等五大资产类别。具体可交易品种、合约规格、交易时间与保证金要求，请以平台交易品种列表及产品披露为准。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false"><span class="faq-num">04</span><span class="faq-text">出入金方式有哪些？到账需要多久？</span><i class="faq-plus"></i></button>
+          <div class="faq-a"><div><p>支持银行转账及多种电子钱包等渠道，具体可用方式取决于您的开户地区与账户类型。到账时间因支付渠道与银行处理时效而异。为保障资金安全，请务必使用与账户持有人同名的支付方式，并在客户门户内提交出入金申请。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false"><span class="faq-num">05</span><span class="faq-text">什么是负余额保护？</span><i class="faq-plus"></i></button>
+          <div class="faq-a"><div><p>在适用法律与账户条款允许的范围内，当极端行情导致账户净值为负时，客户无需对超出账户净值的亏损承担偿付责任。负余额保护的适用范围、例外情形及具体安排，以您适用的客户协议为准。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false"><span class="faq-num">06</span><span class="faq-text">如何联系客户支持？</span><i class="faq-plus"></i></button>
+          <div class="faq-a"><div><p>您可以通过页面右下角的在线客服、客户门户内的消息中心或发送邮件联系客户支持团队。我们提供 7×24 小时多语言服务，支持简体中文。涉及账户安全的紧急事项，请在邮件标题中注明「紧急」。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="cta-section" id="open">
+    <div class="container">
+      <div class="cta-panel reveal">
+        <img class="cta-watermark" src="assets/images/logo-emblem.png" alt="">
+        <div class="cta-copy">
+          <span class="eyebrow">开启交易之旅 · GET STARTED</span>
+          <h2>准备好，与全球市场<br>同行了吗？</h2>
+          <p>3 分钟提交申请，一个账户探索五大资产类别。现在开户，即可先使用模拟账户熟悉平台，用从容的节奏开启您的交易之旅。</p>
+          <div class="cta-actions">
+            <button type="button" class="btn btn-primary btn-lg" data-open="account" data-type="real">开设真实账户<svg class="ico"><use href="#i-arrow"></use></svg></button>
+            <button type="button" class="btn btn-ghost btn-lg" data-open="account" data-type="demo">免费体验模拟账户</button>
+          </div>
+          <ul class="cta-checks">
+            <li><svg class="ico"><use href="#i-check"></use></svg>在线极速申请</li>
+            <li><svg class="ico"><use href="#i-check"></use></svg>费用透明清晰</li>
+            <li><svg class="ico"><use href="#i-check"></use></svg>中文专属支持</li>
+          </ul>
+        </div>
+        <ol class="cta-steps">
+          <li><span>01</span><div><b>在线注册</b><small>填写基本资料，选择账户类型</small></div></li>
+          <li><span>02</span><div><b>完成验证</b><small>提交身份资料，完成风险测评</small></div></li>
+          <li><span>03</span><div><b>入金交易</b><small>存入资金，开启全球市场之旅</small></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img class="footer-logo" src="assets/images/logo-emblem.png" alt="RSFINANCE" width="900" height="893">
+        <p>连接全球市场，以科技让交易更简单。一个账户，探索五大资产类别的无限可能。</p>
+        <div class="socials" aria-label="社交媒体">
+          <button type="button" class="social-btn" data-toast="官方社交媒体主页即将开放" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+          <button type="button" class="social-btn" data-toast="官方社交媒体主页即将开放" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 9H8v11H4.5V9Zm1.75-5.5A1.9 1.9 0 1 1 4.35 5.4 1.9 1.9 0 0 1 6.25 3.5ZM10.5 9h3.35v1.5h.05c.47-.85 1.6-1.75 3.3-1.75 3.53 0 4.18 2.2 4.18 5.07V20h-3.5v-5.15c0-1.23-.02-2.8-1.75-2.8-1.75 0-2.02 1.34-2.02 2.72V20h-3.6V9Z" fill="currentColor"/></svg></button>
+          <button type="button" class="social-btn" data-toast="官方社交媒体主页即将开放" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 9.2v5.6l5-2.8-5-2.8Z" fill="currentColor"/></svg></button>
+          <button type="button" class="social-btn" data-toast="官方社交媒体主页即将开放" aria-label="Telegram"><svg class="ico"><use href="#i-send"></use></svg></button>
+        </div>
+        <div class="footer-apps">
+          <button type="button" class="store-btn dark" data-toast="App Store 下载链接即将开放，敬请期待"><svg class="ico ico-fill"><use href="#i-apple"></use></svg><span><small>下载于</small><b>App Store</b></span></button>
+          <button type="button" class="store-btn dark" data-toast="Android 下载链接即将开放，敬请期待"><svg class="ico"><use href="#i-android"></use></svg><span><small>获取于</small><b>Google Play</b></span></button>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>交易产品</h4>
+        <a href="#products" data-cat-link="fx">外汇</a>
+        <a href="#products" data-cat-link="metals">贵金属</a>
+        <a href="#products" data-cat-link="commodities">大宗商品</a>
+        <a href="#products" data-cat-link="indices">全球指数</a>
+        <a href="#products" data-cat-link="shares">股票差价合约</a>
+        <a href="#products" data-cat-link="etf">ETF</a>
+      </div>
+      <div class="footer-col">
+        <h4>交易平台</h4>
+        <a href="#platforms" data-platform-link="mt5">MetaTrader 5</a>
+        <a href="#platforms" data-platform-link="mt4">MetaTrader 4</a>
+        <a href="#platforms" data-platform-link="web">Web Trader</a>
+        <a href="#platforms" data-platform-link="copy">RS Copy 跟单</a>
+        <a href="#platforms" data-platform-link="app">移动端 App</a>
+      </div>
+      <div class="footer-col">
+        <h4>客户支持</h4>
+        <a href="#faq">帮助中心</a>
+        <button type="button" data-chat-open>在线客服</button>
+        <a href="#academy">交易学院</a>
+        <button type="button" data-legal="risk">风险披露</button>
+        <a href="#accounts">账户类型</a>
+      </div>
+      <div class="footer-col">
+        <h4>关于 RSFINANCE</h4>
+        <a href="#why">为什么选择我们</a>
+        <a href="#security">安全与保障</a>
+        <button type="button" data-legal="privacy">隐私政策</button>
+        <button type="button" data-legal="agreement">客户协议</button>
+        <button type="button" data-legal="cookies">Cookie 政策</button>
+      </div>
+    </div>
+
+    <div class="footer-risk">
+      <div class="fr-title"><svg class="ico"><use href="#i-alert"></use></svg>风险提示</div>
+      <p>差价合约（CFD）及保证金交易具有高风险，可能导致您损失全部本金，未必适合所有投资者。杠杆会同时放大收益与亏损。过往表现、模拟结果或任何示例收益均不代表未来表现，本网站所载行情、价格、涨跌幅、示例收益及其他数据仅为界面演示用途，不构成实时报价、投资建议、要约、招揽或任何收益保证。</p>
+      <p>在决定交易前，请仔细阅读并理解适用的客户协议、风险披露与费用说明，并根据自身的财务状况、投资经验与风险承受能力谨慎决策；如有需要，请寻求独立的专业意见。RSFINANCE 在不同司法管辖区由当地适用的法律实体提供服务，网站内容不构成对任何司法管辖区居民的要约或招揽。</p>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 RSFINANCE. All rights reserved.</span>
+      <div class="legal-links">
+        <button type="button" data-legal="privacy">隐私政策</button>
+        <button type="button" data-legal="risk">风险披露</button>
+        <button type="button" data-legal="agreement">客户协议</button>
+        <button type="button" data-legal="cookies">Cookie 设置</button>
+      </div>
+      <span class="region"><svg class="ico"><use href="#i-globe"></use></svg>Global · 简体中文</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ FLOATING CHAT ============ -->
+<div class="chat-widget" id="chatWidget">
+  <div class="chat-panel" id="chatPanel" role="dialog" aria-label="在线客服" aria-modal="false" hidden>
+    <div class="chat-head">
+      <div class="chat-agent">
+        <span class="ca-ava">RS</span>
+        <div><b>RSFINANCE 在线客服</b><small><i></i>在线 · 通常即时回复</small></div>
+      </div>
+      <button type="button" class="chat-close" id="chatClose" aria-label="关闭对话"><svg class="ico"><use href="#i-close"></use></svg></button>
+    </div>
+    <div class="chat-body" id="chatBody" aria-live="polite">
+      <div class="msg bot">您好，欢迎来到 RSFINANCE。请问有什么可以帮您？</div>
+      <div class="chat-chips">
+        <button type="button" data-say="如何开户">如何开户</button>
+        <button type="button" data-say="出入金方式">出入金方式</button>
+        <button type="button" data-say="账户类型区别">账户类型区别</button>
+        <button type="button" data-say="转人工">转人工</button>
+      </div>
+    </div>
+    <form class="chat-input" id="chatForm" autocomplete="off">
+      <input type="text" id="chatText" placeholder="输入您的问题…" aria-label="输入问题" maxlength="120">
+      <button type="submit" aria-label="发送"><svg class="ico"><use href="#i-send"></use></svg></button>
+    </form>
+    <div class="chat-note">自动回复为演示内容，不构成任何投资建议</div>
+  </div>
+  <button type="button" class="chat-fab" id="chatFab" aria-label="打开在线客服" aria-expanded="false" aria-controls="chatPanel">
+    <svg class="ico ico-chat"><use href="#i-message"></use></svg>
+    <svg class="ico ico-x"><use href="#i-close"></use></svg>
+    <span class="fab-dot"></span>
+  </button>
+</div>
+<button type="button" class="back-top" id="backTop" aria-label="返回顶部"><svg class="ico"><use href="#i-chevron-up"></use></svg></button>
+
+<!-- ============ ACCOUNT MODAL ============ -->
+<div class="modal" id="accountModal" aria-hidden="true">
+  <div class="modal-backdrop" data-close-modal></div>
+  <div class="modal-dialog modal-account" role="dialog" aria-modal="true" aria-labelledby="accountModalTitle" tabindex="-1">
+    <button type="button" class="modal-close" data-close-modal aria-label="关闭窗口"><svg class="ico"><use href="#i-close"></use></svg></button>
+    <aside class="modal-side">
+      <img class="ms-logo" src="assets/images/logo-emblem.png" alt="RSFINANCE">
+      <h3>开启您的<br>RSFINANCE 之旅</h3>
+      <ul>
+        <li><svg class="ico"><use href="#i-check"></use></svg>一个账户，探索五大资产类别</li>
+        <li><svg class="ico"><use href="#i-check"></use></svg>极速执行与透明报价</li>
+        <li><svg class="ico"><use href="#i-check"></use></svg>7×24 中文客户支持</li>
+      </ul>
+      <p class="ms-note">模拟账户使用虚拟资金，不涉及真实资金风险。投资有风险，入市需谨慎。</p>
+    </aside>
+    <div class="modal-main">
+      <div class="modal-head">
+        <span class="eyebrow dark">在线申请</span>
+        <h2 id="accountModalTitle">开设真实账户</h2>
+        <p id="accountLead">请填写以下信息，我们的团队将尽快与您联系。</p>
+      </div>
+      <div class="seg-control" role="tablist" aria-label="账户模式">
+        <button type="button" class="seg-btn is-active" role="tab" aria-selected="true" data-acc-mode="real">真实账户</button>
+        <button type="button" class="seg-btn" role="tab" aria-selected="false" data-acc-mode="demo">模拟账户</button>
+      </div>
+      <form id="accountForm" novalidate>
+        <div class="form-row two">
+          <label class="field"><span>姓名</span><input type="text" name="name" placeholder="请输入您的姓名" autocomplete="name"></label>
+          <label class="field"><span>手机号码</span><input type="tel" name="phone" placeholder="用于接收账户通知" autocomplete="tel"></label>
+        </div>
+        <label class="field"><span>电子邮箱</span><input type="email" name="email" placeholder="name@example.com" autocomplete="email"></label>
+        <div class="form-row two">
+          <label class="field field-account"><span>账户类型</span>
+            <select name="account">
+              <option value="standard">标准账户（STANDARD）</option>
+              <option value="ecn">ECN 账户（ECN）</option>
+            </select>
+          </label>
+          <label class="field"><span>国家 / 地区</span>
+            <select name="region">
+              <option value="cn">中国大陆</option>
+              <option value="hk">中国香港</option>
+              <option value="mo">中国澳门</option>
+              <option value="tw">中国台湾</option>
+              <option value="sg">新加坡</option>
+              <option value="my">马来西亚</option>
+              <option value="other">其他地区</option>
+            </select>
+          </label>
+        </div>
+        <label class="field"><span>登录密码</span><input type="password" name="password" placeholder="8 位以上，需同时包含字母与数字" autocomplete="new-password"></label>
+        <p class="form-error" id="accountError" role="alert"></p>
+        <label class="checkline">
+          <input type="checkbox" name="agree">
+          <span>我已阅读并同意 <button type="button" data-legal="risk">《风险披露声明》</button> 与 <button type="button" data-legal="privacy">《隐私政策》</button>，并确认自身符合所在地法律法规要求。</span>
+        </label>
+        <button type="submit" class="btn btn-primary btn-block btn-lg" id="accountSubmit">提交申请<svg class="ico"><use href="#i-arrow"></use></svg></button>
+        <p class="form-note"><svg class="ico"><use href="#i-info"></use></svg>演示环境：本表单不会向服务器发送任何信息。</p>
+      </form>
+      <div class="form-success" id="accountSuccess" hidden>
+        <span class="success-ico"><svg class="ico"><use href="#i-check"></use></svg></span>
+        <h3 id="successTitle">申请已暂存</h3>
+        <p id="successText">当前为前端演示环境，尚未连接后端服务，您的资料仅保存在本机浏览器中，未发送至任何服务器。</p>
+        <div class="success-ref">模拟申请编号：<b id="successRef">RS-20261226-0000</b></div>
+        <div class="success-actions">
+          <button type="button" class="btn btn-primary btn-block" data-close-modal>完成</button>
+          <button type="button" class="btn btn-outline-navy btn-block" id="successAgain">返回修改</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ LOGIN MODAL ============ -->
+<div class="modal" id="loginModal" aria-hidden="true">
+  <div class="modal-backdrop" data-close-modal></div>
+  <div class="modal-dialog modal-login" role="dialog" aria-modal="true" aria-labelledby="loginTitle" tabindex="-1">
+    <button type="button" class="modal-close" data-close-modal aria-label="关闭窗口"><svg class="ico"><use href="#i-close"></use></svg></button>
+    <div class="modal-head">
+      <span class="eyebrow dark">客户门户</span>
+      <h2 id="loginTitle">登录账户</h2>
+      <p>使用您的 RSFINANCE 账户邮箱登录客户门户。</p>
+    </div>
+    <form id="loginForm" novalidate>
+      <label class="field"><span>电子邮箱</span><input type="email" name="email" placeholder="name@example.com" autocomplete="username"></label>
+      <label class="field"><span>密码</span><input type="password" name="password" placeholder="请输入登录密码" autocomplete="current-password"></label>
+      <div class="login-row"><label class="remember"><input type="checkbox" name="remember"><span>记住我</span></label><button type="button" class="text-link dark" data-toast="密码找回功能将在接入账户系统后开放">忘记密码？</button></div>
+      <p class="form-error" id="loginError" role="alert"></p>
+      <button type="submit" class="btn btn-primary btn-block btn-lg">登录客户门户<svg class="ico"><use href="#i-arrow"></use></svg></button>
+      <p class="form-note center">演示站点暂未接入账户认证系统</p>
+      <div class="login-divider"><span>还没有 RSFINANCE 账户？</span></div>
+      <button type="button" class="btn btn-outline-navy btn-block" data-open="account" data-type="real">立即开设账户</button>
+    </form>
+  </div>
+</div>
+
+<!-- ============ DOC / ARTICLE MODAL ============ -->
+<div class="modal" id="docModal" aria-hidden="true">
+  <div class="modal-backdrop" data-close-modal></div>
+  <div class="modal-dialog modal-doc" role="dialog" aria-modal="true" aria-labelledby="docTitle" tabindex="-1">
+    <button type="button" class="modal-close" data-close-modal aria-label="关闭窗口"><svg class="ico"><use href="#i-close"></use></svg></button>
+    <div class="doc-head">
+      <span class="eyebrow dark" id="docTag">法律文件</span>
+      <h2 id="docTitle">风险披露声明</h2>
+      <p class="doc-meta" id="docMeta"></p>
+    </div>
+    <div class="doc-body" id="docBody"></div>
+  </div>
+</div>
+
+<!-- ============ TOAST ============ -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
